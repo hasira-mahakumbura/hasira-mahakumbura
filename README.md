@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Hasira Mahakumbura 👋
 
-<!--
-**hasira-mahakumbura/hasira-mahakumbura** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+IT undergraduate at SLIIT, interested in  AI and Machine Learning.
 
-Here are some ideas to get you started:
+## Currently learning
+- Python
+- NumPy, Pandas and Matplotlib
+- Machine learning basics with scikit-learn
+- Git and GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Goals
+- Build :**Student Performance Predictor:** a model that estimates exam results from factors such as study hours and attendance.
+
+## Contact
+- LinkedIn: www.linkedin.com/in/hasira-mahakumbura-3221412bb
+- Email: hasiramahakumbura2005@gmail.com
